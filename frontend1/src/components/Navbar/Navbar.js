@@ -54,7 +54,7 @@ const Navbar = () => {
             <div className="english-title">
               <strong>Rural Development & Panchayat Raj Department</strong>
             </div>
-            <div className="state-name">Government Of Maharashtra</div>
+            <div className="state-name">Government Of India</div>
           </div>
 
           <div className="right-logo">

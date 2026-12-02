@@ -21,12 +21,10 @@ const Login = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-
-    const endpoint =
-      loginType === 'citizen'
-        ? 'https://gramconnect.onrender.com/api/auth/login/citizen'
-        : 'https://gramconnect.onrender.com/api/auth/login/admin';
-
+  const endpoint =
+  loginType === 'citizen'
+    ? 'http://localhost:5000/api/auth/login/citizen'
+    : 'http://localhost:5000/api/auth/login/admin';
     try {
       const response = await fetch(endpoint, {
         method: 'POST',

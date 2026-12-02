@@ -33,13 +33,11 @@ const Register = () => {
     if (formData.password !== formData.confirmPassword) {
       alert('Passwords do not match.');
       return;
-    }
-
-    const endpoint =
-      loginType === 'citizen'
-        ? 'https://gramconnect.onrender.com/api/auth/register/citizen'
-        : 'https://gramconnect.onrender.com/api/auth/register/admin';
-
+            }
+     const endpoint =
+        loginType === 'citizen'
+    ? 'http://localhost:5000/api/auth/register/citizen'
+    : 'http://localhost:5000/api/auth/register/admin';
     const designationRoleMap = {
       grampanchayat_official: 'sarpanch',
       block_development_officer: 'gramsevak',

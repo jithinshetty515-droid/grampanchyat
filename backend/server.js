@@ -17,8 +17,12 @@ const app = express();
 
 // ✅ CORS setup for deployed frontend
 app.use(cors({
-  origin: 'https://gram-connect.vercel.app',
-  credentials: true // if you're using cookies or auth headers
+  origin: [
+    'http://localhost:3000',
+    'http://localhost:3001',
+    'https://gram-connect.vercel.app'
+  ],
+  credentials: true
 }));
 
 app.use(express.json());
